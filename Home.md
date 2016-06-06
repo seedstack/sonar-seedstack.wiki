@@ -10,7 +10,7 @@ This SONAR plugin can analyze a SeedStack project to find defects and violations
 
 ## Business framework checks
 
-* All fields of Value Objects must be final. MAJOR.
+* Field of value objects must not be modifiable. MAJOR.
 * No entity or value object field can reference an entity from another aggregate. MAJOR.
 * Classes should only have one responsibility. MAJOR.
 * Domain layer cannot reference a class from application layer. MAJOR.
