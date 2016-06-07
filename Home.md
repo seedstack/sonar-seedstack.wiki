@@ -4,9 +4,12 @@ This SONAR plugin can analyze a SeedStack project to find defects and violations
 
 ## Basic checks
 
-* No use of classes located in org.seedstack.*.internal.* packages. MAJOR.
-* No use of Guice alternative of JSR-330 annotations. MAJOR.
-* Avoid usage io.nuun.* classes. MAJOR.
+* No use of classes located in org.seedstack.*.internal.* packages. MAJOR. 30min.
+* No use of Guice alternative of JSR-330 annotations. MAJOR. 5min.
+
+## Transaction checks
+
+* Don't use @Transactional on private or final methods as they cannot be intercepted. CRITICAL.
 
 ## Business framework checks
 
